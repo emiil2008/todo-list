@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>To-Do List</title>
+</head>
+<body>
+    <main id="container">
+        <form id="create-container">
+            <input type="text" id="todo-title" placeholder="Title" required autocomplete="off">
+                <textarea id="todo-description" placeholder="Description..."></textarea>
+            <input type="datetime-local" id="todo-datetime">
+            <p class="info-text">- Blank deadline = no time limit (hides date & time)</p>
+            <button>Add to To-Do</button>
+        </form>
+
+        <div id="items-container">
+            <div id="status-bar">
+                <p title="Overdue" style="color: #ef4444;"><i class="fa-regular fa-clock"></i> <span id="status-overdue">0</span></p><hr>
+                <p title="Incomplete" style="color: #cbd5e1;"><i class="fa-solid fa-o"></i> <span id="status-incomplete">0</span></p><hr>
+                <p title="Completed" style="color: #22c55e;"><i class="fa-solid fa-check"></i> <span id="status-completed">0</span></p>
+            </div>
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>
